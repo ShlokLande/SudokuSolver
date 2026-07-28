@@ -26,21 +26,21 @@ public class Cell {
 	}
 	
 	
-	///TODO: canBe 
+	// canBe 
 	//This method returns TRUE or False depending on whether the cell has the potential to be number
 	public boolean canBe(int number)
 	{
 		return potential[number];
 	}
 	
-	///TODO: cantBe
+	// cantBe
 	//This sets the potential array to be false for a given number
 	public void cantBe(int number)
 	{
 		potential[number] = false;
 	}
 	
-	///TODO: numberOfPotentials
+	// numberOfPotentials
 	//This method returns a count of the number of potential numbers that the cell could be.
 	public int numberOfPotentials()
 	{
@@ -53,7 +53,7 @@ public class Cell {
 		return count;
 	}
 	
-	///TODO: getFirstPotential
+	// getFirstPotential
 	//This method will return the first number that a cell can possibly be.
 	public int getFirstPotential()
 	{
@@ -102,7 +102,7 @@ public class Cell {
 		return number;
 	}
 	
-	///TODO: setNumber
+	// setNumber
 	// This method sets the number for the cell but also sets all of the potentials for the cell (except for the solved number)
 	//		to be false
 	public void setNumber(int number) {

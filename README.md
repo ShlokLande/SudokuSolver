@@ -1,1 +1,3 @@
 # SudokuSolver
+
+This is a side project I worked on, so I can cheat and brag about my sudoku skills. This project uses Java, and cna solve easy and medium sudoku problems with a 100% certaintity, and is a 50/50 with hard problems :(. To get this to work, the board needs to be given to the algorithm in the form of a text file, like the easyPuzzle.txt. It will then print the completed board in terminal.
